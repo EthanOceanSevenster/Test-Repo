@@ -12,3 +12,4 @@ Add footer with social media links
 Update color scheme to match brand
 Add Google Fonts import for Poppins
 Create contact form with validation
+Fix form submission handler
