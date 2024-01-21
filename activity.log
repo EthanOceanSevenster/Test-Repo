@@ -13,3 +13,4 @@ Update color scheme to match brand
 Add Google Fonts import for Poppins
 Create contact form with validation
 Fix form submission handler
+Add smooth scrolling to anchor links
