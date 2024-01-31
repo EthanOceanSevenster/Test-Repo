@@ -21,3 +21,4 @@ Fix mobile layout breaking on small screens
 Add CSS animations on scroll
 Refactor CSS into separate modules
 Remove unused font imports
+Add project screenshots to cards
