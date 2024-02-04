@@ -24,3 +24,4 @@ Remove unused font imports
 Add project screenshots to cards
 Update footer copyright year
 Fix broken image paths
+Add loading spinner component
