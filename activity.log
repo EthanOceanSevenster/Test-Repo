@@ -26,3 +26,4 @@ Update footer copyright year
 Fix broken image paths
 Add loading spinner component
 Implement lazy loading for images
+Clean up commented-out code
