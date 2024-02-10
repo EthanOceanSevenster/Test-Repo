@@ -28,3 +28,4 @@ Add loading spinner component
 Implement lazy loading for images
 Clean up commented-out code
 Deploy configuration for Netlify
+Add custom 404 page
