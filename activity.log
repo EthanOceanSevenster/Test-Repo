@@ -36,3 +36,4 @@ Style testimonial cards with shadows
 Fix flexbox alignment in projects grid
 Add hover effects to project cards
 Update meta description for SEO
+Remove test files from production
