@@ -40,3 +40,4 @@ Remove test files from production
 Final cleanup before v1 launch
 Initialize task manager project with npm
 Set up Express.js server
+Create basic route handlers
