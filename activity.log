@@ -42,3 +42,4 @@ Initialize task manager project with npm
 Set up Express.js server
 Create basic route handlers
 Add MongoDB connection config
+Create Task model schema
