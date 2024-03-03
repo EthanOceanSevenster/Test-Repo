@@ -45,3 +45,4 @@ Add MongoDB connection config
 Create Task model schema
 Implement GET /api/tasks endpoint
 Add POST /api/tasks endpoint
+Create PUT /api/tasks/:id endpoint
