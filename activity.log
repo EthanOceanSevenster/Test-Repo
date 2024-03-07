@@ -48,3 +48,4 @@ Add POST /api/tasks endpoint
 Create PUT /api/tasks/:id endpoint
 Add DELETE /api/tasks/:id endpoint
 Implement input validation middleware
+Add error handling middleware
