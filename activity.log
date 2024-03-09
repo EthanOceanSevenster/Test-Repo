@@ -49,3 +49,4 @@ Create PUT /api/tasks/:id endpoint
 Add DELETE /api/tasks/:id endpoint
 Implement input validation middleware
 Add error handling middleware
+Create frontend with vanilla JS
