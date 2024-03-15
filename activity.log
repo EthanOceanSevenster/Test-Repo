@@ -54,3 +54,4 @@ Style task list with CSS Grid
 Add task creation form
 Implement task completion toggle
 Add task deletion with confirmation
+Fix date formatting in task display
