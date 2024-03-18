@@ -56,3 +56,4 @@ Implement task completion toggle
 Add task deletion with confirmation
 Fix date formatting in task display
 Add priority levels to tasks
+Implement task filtering by status
