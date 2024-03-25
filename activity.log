@@ -61,3 +61,4 @@ Add sort by date functionality
 Create task categories feature
 Fix category dropdown not closing
 Add search functionality
+Implement pagination for task list
