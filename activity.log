@@ -64,3 +64,4 @@ Add search functionality
 Implement pagination for task list
 Add due date picker component
 Fix timezone offset in date display
+Add task editing inline
