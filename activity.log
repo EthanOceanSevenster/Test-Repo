@@ -67,3 +67,4 @@ Fix timezone offset in date display
 Add task editing inline
 Implement drag and drop reordering
 Fix drag ghost image styling
+Add local storage fallback
