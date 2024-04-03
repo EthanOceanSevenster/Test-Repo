@@ -68,3 +68,4 @@ Add task editing inline
 Implement drag and drop reordering
 Fix drag ghost image styling
 Add local storage fallback
+Create user authentication system
