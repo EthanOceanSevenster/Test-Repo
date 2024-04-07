@@ -71,3 +71,4 @@ Add local storage fallback
 Create user authentication system
 Add login page UI
 Implement JWT token generation
+Add protected route middleware
