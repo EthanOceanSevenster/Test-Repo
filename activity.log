@@ -74,3 +74,4 @@ Implement JWT token generation
 Add protected route middleware
 Fix token expiration handling
 Add password hashing with bcrypt
+Create registration page
