@@ -75,3 +75,4 @@ Add protected route middleware
 Fix token expiration handling
 Add password hashing with bcrypt
 Create registration page
+Add email validation on signup
