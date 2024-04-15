@@ -77,3 +77,4 @@ Add password hashing with bcrypt
 Create registration page
 Add email validation on signup
 Fix duplicate user registration bug
+Add logout functionality
