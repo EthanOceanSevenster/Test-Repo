@@ -79,3 +79,4 @@ Add email validation on signup
 Fix duplicate user registration bug
 Add logout functionality
 Implement refresh token rotation
+Update API documentation
