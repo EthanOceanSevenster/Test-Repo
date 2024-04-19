@@ -80,3 +80,4 @@ Fix duplicate user registration bug
 Add logout functionality
 Implement refresh token rotation
 Update API documentation
+Add rate limiting to auth routes
