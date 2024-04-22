@@ -82,3 +82,4 @@ Implement refresh token rotation
 Update API documentation
 Add rate limiting to auth routes
 Fix CORS configuration
+Add environment variable support
