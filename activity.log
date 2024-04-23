@@ -83,3 +83,4 @@ Update API documentation
 Add rate limiting to auth routes
 Fix CORS configuration
 Add environment variable support
+Remove hardcoded database URL
