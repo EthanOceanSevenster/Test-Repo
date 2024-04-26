@@ -85,3 +85,4 @@ Fix CORS configuration
 Add environment variable support
 Remove hardcoded database URL
 Update dependencies to latest versions
+Fix security vulnerability in jsonwebtoken
