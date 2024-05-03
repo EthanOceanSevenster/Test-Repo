@@ -90,3 +90,4 @@ Add unit tests for task model
 Write integration tests for API endpoints
 Scaffold weather dashboard project
 Add OpenWeatherMap API integration
+Create current weather display component
