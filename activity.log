@@ -92,3 +92,4 @@ Scaffold weather dashboard project
 Add OpenWeatherMap API integration
 Create current weather display component
 Implement city search functionality
+Add 5-day forecast section
