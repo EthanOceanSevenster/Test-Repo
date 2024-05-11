@@ -96,3 +96,4 @@ Add 5-day forecast section
 Create weather icon mapping
 Style dashboard with dark theme
 Add temperature unit toggle (C/F)
+Implement geolocation for current city
