@@ -98,3 +98,4 @@ Style dashboard with dark theme
 Add temperature unit toggle (C/F)
 Implement geolocation for current city
 Fix API rate limit handling
+Add loading skeleton animations
