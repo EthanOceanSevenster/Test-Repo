@@ -101,3 +101,4 @@ Fix API rate limit handling
 Add loading skeleton animations
 Create humidity and wind display
 Add UV index indicator
+Implement weather alerts banner
