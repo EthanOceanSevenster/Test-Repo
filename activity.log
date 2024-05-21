@@ -104,3 +104,4 @@ Add UV index indicator
 Implement weather alerts banner
 Fix forecast date parsing error
 Add sunrise and sunset times
+Create hourly forecast chart
