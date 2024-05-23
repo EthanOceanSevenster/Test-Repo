@@ -105,3 +105,4 @@ Implement weather alerts banner
 Fix forecast date parsing error
 Add sunrise and sunset times
 Create hourly forecast chart
+Implement Chart.js for temperature graph
