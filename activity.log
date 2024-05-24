@@ -106,3 +106,4 @@ Fix forecast date parsing error
 Add sunrise and sunset times
 Create hourly forecast chart
 Implement Chart.js for temperature graph
+Fix chart not updating on city change
