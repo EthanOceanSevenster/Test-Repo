@@ -108,3 +108,4 @@ Create hourly forecast chart
 Implement Chart.js for temperature graph
 Fix chart not updating on city change
 Add saved locations feature
+Implement local storage for favorites
