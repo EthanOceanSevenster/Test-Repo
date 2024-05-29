@@ -110,3 +110,4 @@ Fix chart not updating on city change
 Add saved locations feature
 Implement local storage for favorites
 Add weather map integration
+Fix map tiles not loading
