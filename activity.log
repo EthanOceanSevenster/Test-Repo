@@ -115,3 +115,4 @@ Create responsive layout for tablet
 Add PWA manifest file
 Implement service worker for offline
 Fix cache invalidation strategy
+Add air quality index display
