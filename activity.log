@@ -117,3 +117,4 @@ Implement service worker for offline
 Fix cache invalidation strategy
 Add air quality index display
 Update error messages for API failures
+Remove console.log statements
