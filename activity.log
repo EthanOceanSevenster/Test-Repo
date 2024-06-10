@@ -119,3 +119,4 @@ Add air quality index display
 Update error messages for API failures
 Remove console.log statements
 Add unit tests for API service
+Fix test mocks for fetch calls
