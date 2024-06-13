@@ -121,3 +121,4 @@ Remove console.log statements
 Add unit tests for API service
 Fix test mocks for fetch calls
 Update README with screenshots
+Add deployment instructions
