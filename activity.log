@@ -131,3 +131,4 @@ Add product detail page
 Implement shopping cart context
 Create cart sidebar component
 Add quantity selector to cart items
+Implement cart total calculation
