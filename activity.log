@@ -132,3 +132,4 @@ Implement shopping cart context
 Create cart sidebar component
 Add quantity selector to cart items
 Implement cart total calculation
+Fix floating point price calculation
