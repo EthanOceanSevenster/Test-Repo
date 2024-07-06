@@ -138,3 +138,4 @@ Create category filter sidebar
 Implement price range slider
 Add sort by price and name
 Fix filter reset not working
+Create product search with debounce
