@@ -140,3 +140,4 @@ Add sort by price and name
 Fix filter reset not working
 Create product search with debounce
 Add wishlist functionality
+Implement product comparison view
