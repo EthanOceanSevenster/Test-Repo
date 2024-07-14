@@ -144,3 +144,4 @@ Implement product comparison view
 Fix comparison table overflow on mobile
 Add checkout form component
 Create order summary section
+Implement form validation with Zod
