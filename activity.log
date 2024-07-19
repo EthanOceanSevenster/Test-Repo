@@ -148,3 +148,4 @@ Implement form validation with Zod
 Add payment method selection
 Create Stripe payment integration
 Fix Stripe webhook handling
+Add order confirmation page
