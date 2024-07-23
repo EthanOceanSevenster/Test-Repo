@@ -151,3 +151,4 @@ Fix Stripe webhook handling
 Add order confirmation page
 Implement order history page
 Create user profile settings
+Add address book management
