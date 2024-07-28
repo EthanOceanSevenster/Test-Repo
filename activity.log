@@ -155,3 +155,4 @@ Add address book management
 Fix address form state handling
 Add product reviews section
 Implement star rating component
+Fix review submission error handling
