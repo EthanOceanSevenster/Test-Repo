@@ -160,3 +160,4 @@ Add product recommendations
 Create recently viewed products
 Implement breadcrumb navigation
 Add SEO meta tags per page
+Fix React Router scroll restoration
