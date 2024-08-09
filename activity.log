@@ -164,3 +164,4 @@ Fix React Router scroll restoration
 Add skeleton loading states
 Implement infinite scroll for products
 Fix memory leak in scroll listener
+Add toast notification component
