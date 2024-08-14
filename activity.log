@@ -167,3 +167,4 @@ Fix memory leak in scroll listener
 Add toast notification component
 Create admin product management page
 Implement image upload for products
+Fix image resize on upload
