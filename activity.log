@@ -169,3 +169,4 @@ Create admin product management page
 Implement image upload for products
 Fix image resize on upload
 Add inventory tracking
+Update product schema with variants
