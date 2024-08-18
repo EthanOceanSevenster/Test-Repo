@@ -170,3 +170,4 @@ Implement image upload for products
 Fix image resize on upload
 Add inventory tracking
 Update product schema with variants
+Fix variant selection UI
