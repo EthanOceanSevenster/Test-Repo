@@ -171,3 +171,4 @@ Fix image resize on upload
 Add inventory tracking
 Update product schema with variants
 Fix variant selection UI
+Remove deprecated API endpoints
