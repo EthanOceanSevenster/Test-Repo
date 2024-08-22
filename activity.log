@@ -173,3 +173,4 @@ Update product schema with variants
 Fix variant selection UI
 Remove deprecated API endpoints
 Write component unit tests
+Set up Next.js blog project
