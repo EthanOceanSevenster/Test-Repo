@@ -179,3 +179,4 @@ Create blog post layout template
 Add markdown rendering styles
 Implement syntax highlighting for code
 Create blog index page with cards
+Add post metadata frontmatter
