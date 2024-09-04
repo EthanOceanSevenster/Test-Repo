@@ -183,3 +183,4 @@ Add post metadata frontmatter
 Implement tag filtering system
 Fix tag URL encoding issue
 Add reading time estimation
+Create table of contents component
