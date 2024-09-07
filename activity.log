@@ -185,3 +185,4 @@ Fix tag URL encoding issue
 Add reading time estimation
 Create table of contents component
 Implement smooth scroll for TOC links
+Add dark mode toggle
