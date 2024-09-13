@@ -190,3 +190,4 @@ Fix dark mode flash on page load
 Create newsletter signup form
 Add RSS feed generation
 Implement sitemap generation
+Fix sitemap URL formatting
