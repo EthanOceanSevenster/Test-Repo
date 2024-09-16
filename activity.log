@@ -192,3 +192,4 @@ Add RSS feed generation
 Implement sitemap generation
 Fix sitemap URL formatting
 Add social sharing buttons
+Create Open Graph image generator
