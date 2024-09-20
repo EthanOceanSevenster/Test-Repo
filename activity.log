@@ -195,3 +195,4 @@ Add social sharing buttons
 Create Open Graph image generator
 Fix OG image caching
 Add related posts section
+Implement post search with Fuse.js
