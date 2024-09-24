@@ -198,3 +198,4 @@ Add related posts section
 Implement post search with Fuse.js
 Fix search results highlighting
 Add pagination to blog index
+Create author bio component
