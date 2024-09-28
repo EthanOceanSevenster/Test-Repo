@@ -201,3 +201,4 @@ Add pagination to blog index
 Create author bio component
 Add multiple author support
 Fix author page routing
+Implement comments with Giscus
