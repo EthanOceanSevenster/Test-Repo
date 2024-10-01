@@ -203,3 +203,4 @@ Add multiple author support
 Fix author page routing
 Implement comments with Giscus
 Add comment moderation settings
+Create draft post functionality
