@@ -204,3 +204,4 @@ Fix author page routing
 Implement comments with Giscus
 Add comment moderation settings
 Create draft post functionality
+Fix draft preview not rendering
