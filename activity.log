@@ -208,3 +208,4 @@ Fix draft preview not rendering
 Add post series feature
 Implement breadcrumb for series
 Add copy code button to snippets
+Fix code block overflow on mobile
