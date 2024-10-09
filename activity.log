@@ -209,3 +209,4 @@ Add post series feature
 Implement breadcrumb for series
 Add copy code button to snippets
 Fix code block overflow on mobile
+Create custom 500 error page
