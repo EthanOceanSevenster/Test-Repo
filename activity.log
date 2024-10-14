@@ -213,3 +213,4 @@ Create custom 500 error page
 Add analytics with Plausible
 Fix hydration mismatch errors
 Update dependencies and fix breaking changes
+Remove unused Tailwind classes
