@@ -215,3 +215,4 @@ Fix hydration mismatch errors
 Update dependencies and fix breaking changes
 Remove unused Tailwind classes
 Add Lighthouse performance fixes
+Optimize image loading with next/image
