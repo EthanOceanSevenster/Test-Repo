@@ -216,3 +216,4 @@ Update dependencies and fix breaking changes
 Remove unused Tailwind classes
 Add Lighthouse performance fixes
 Optimize image loading with next/image
+Fix cumulative layout shift issues
