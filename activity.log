@@ -223,3 +223,4 @@ Set up TypeScript configuration
 Add ESLint and Prettier config
 Create project folder structure
 Implement database connection pool
+Add migration system with Knex
