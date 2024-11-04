@@ -229,3 +229,4 @@ Add seed data for development
 Implement user CRUD operations
 Create authentication controller
 Add OAuth2 Google login
+Fix OAuth callback URL mismatch
