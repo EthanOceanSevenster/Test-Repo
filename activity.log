@@ -230,3 +230,4 @@ Implement user CRUD operations
 Create authentication controller
 Add OAuth2 Google login
 Fix OAuth callback URL mismatch
+Implement role-based access control
