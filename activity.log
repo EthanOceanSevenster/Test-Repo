@@ -233,3 +233,4 @@ Fix OAuth callback URL mismatch
 Implement role-based access control
 Add admin middleware
 Create API versioning structure
+Implement request logging with Winston
