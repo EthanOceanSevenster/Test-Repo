@@ -237,3 +237,4 @@ Implement request logging with Winston
 Add request ID tracking
 Fix log rotation configuration
 Create health check endpoint
+Add Swagger API documentation
