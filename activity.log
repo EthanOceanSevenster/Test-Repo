@@ -239,3 +239,4 @@ Fix log rotation configuration
 Create health check endpoint
 Add Swagger API documentation
 Fix Swagger schema definitions
+Implement file upload with Multer
