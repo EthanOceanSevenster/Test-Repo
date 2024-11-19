@@ -240,3 +240,4 @@ Create health check endpoint
 Add Swagger API documentation
 Fix Swagger schema definitions
 Implement file upload with Multer
+Add image processing with Sharp
