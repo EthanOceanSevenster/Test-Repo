@@ -241,3 +241,4 @@ Add Swagger API documentation
 Fix Swagger schema definitions
 Implement file upload with Multer
 Add image processing with Sharp
+Fix memory leak in image processing
