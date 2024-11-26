@@ -245,3 +245,4 @@ Fix memory leak in image processing
 Create email service with templates
 Add password reset flow
 Fix reset token expiration check
+Implement webhook system
