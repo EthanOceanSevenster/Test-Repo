@@ -247,3 +247,4 @@ Add password reset flow
 Fix reset token expiration check
 Implement webhook system
 Add webhook retry logic
+Fix webhook payload serialization
