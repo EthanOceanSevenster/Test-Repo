@@ -249,3 +249,4 @@ Implement webhook system
 Add webhook retry logic
 Fix webhook payload serialization
 Create Docker configuration
+Add docker-compose for local dev
