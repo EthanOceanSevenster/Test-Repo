@@ -251,3 +251,4 @@ Fix webhook payload serialization
 Create Docker configuration
 Add docker-compose for local dev
 Fix container networking issues
+Implement Redis caching layer
