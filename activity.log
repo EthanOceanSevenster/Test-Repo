@@ -258,3 +258,4 @@ Create CI/CD pipeline with GitHub Actions
 Add test coverage reporting
 Fix flaky tests in CI
 Implement database backup script
+Add monitoring with Prometheus metrics
