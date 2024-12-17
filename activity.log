@@ -261,3 +261,4 @@ Implement database backup script
 Add monitoring with Prometheus metrics
 Fix metrics endpoint authentication
 Create deployment documentation
+Remove deprecated middleware
