@@ -263,3 +263,4 @@ Fix metrics endpoint authentication
 Create deployment documentation
 Remove deprecated middleware
 Update all dependencies to latest
+Initialize React Native project
