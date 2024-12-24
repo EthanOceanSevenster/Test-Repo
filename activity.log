@@ -266,3 +266,4 @@ Update all dependencies to latest
 Initialize React Native project
 Configure navigation with React Navigation
 Create bottom tab navigator
+Add splash screen configuration
