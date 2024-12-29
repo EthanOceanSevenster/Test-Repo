@@ -270,3 +270,4 @@ Add splash screen configuration
 Create home screen layout
 Implement pull-to-refresh
 Add onboarding screens
+Fix swipe gesture on Android
