@@ -274,3 +274,4 @@ Fix swipe gesture on Android
 Create user profile screen
 Add profile image picker
 Fix image cropper aspect ratio
+Implement push notifications
