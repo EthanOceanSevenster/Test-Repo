@@ -279,3 +279,4 @@ Add notification preferences screen
 Fix notification badge count
 Create settings screen
 Add biometric authentication
+Fix Face ID prompt not showing
