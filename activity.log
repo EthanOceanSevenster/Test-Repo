@@ -282,3 +282,4 @@ Add biometric authentication
 Fix Face ID prompt not showing
 Implement offline data sync
 Add SQLite local database
+Fix sync conflict resolution
