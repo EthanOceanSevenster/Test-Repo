@@ -286,3 +286,4 @@ Fix sync conflict resolution
 Create activity feed component
 Add infinite scroll to feed
 Fix feed item rendering performance
+Implement deep linking
