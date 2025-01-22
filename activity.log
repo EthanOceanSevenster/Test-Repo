@@ -288,3 +288,4 @@ Add infinite scroll to feed
 Fix feed item rendering performance
 Implement deep linking
 Add universal links config
+Fix deep link routing on cold start
