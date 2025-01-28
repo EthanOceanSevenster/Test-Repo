@@ -292,3 +292,4 @@ Fix deep link routing on cold start
 Create custom animated header
 Add parallax scroll effect
 Fix header animation jank
+Implement in-app purchases
