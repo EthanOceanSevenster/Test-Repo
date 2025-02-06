@@ -299,3 +299,4 @@ Create app store screenshots
 Add accessibility labels
 Fix VoiceOver navigation order
 Implement crash reporting with Sentry
+Add performance monitoring
