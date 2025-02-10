@@ -302,3 +302,4 @@ Implement crash reporting with Sentry
 Add performance monitoring
 Fix ANR issues on Android
 Create beta testing workflow
+Update React Native to latest version
