@@ -304,3 +304,4 @@ Fix ANR issues on Android
 Create beta testing workflow
 Update React Native to latest version
 Fix breaking changes from RN upgrade
+Add E2E tests with Detox
