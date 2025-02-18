@@ -308,3 +308,4 @@ Add E2E tests with Detox
 Fix Detox build configuration
 Remove unused native modules
 Clean up Android build warnings
+Set up dashboard project with Vue 3
