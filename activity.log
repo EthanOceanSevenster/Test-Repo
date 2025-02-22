@@ -311,3 +311,4 @@ Clean up Android build warnings
 Set up dashboard project with Vue 3
 Configure Pinia state management
 Create sidebar navigation component
+Add collapsible sidebar animation
