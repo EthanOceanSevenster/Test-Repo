@@ -314,3 +314,4 @@ Create sidebar navigation component
 Add collapsible sidebar animation
 Create dashboard overview page
 Implement KPI cards component
+Add real-time data websocket
