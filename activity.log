@@ -317,3 +317,4 @@ Implement KPI cards component
 Add real-time data websocket
 Fix websocket reconnection logic
 Create line chart component
+Add bar chart for comparisons
