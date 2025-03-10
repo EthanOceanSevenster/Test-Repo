@@ -323,3 +323,4 @@ Fix chart tooltip positioning
 Create data table component
 Add column sorting and filtering
 Implement CSV export functionality
+Fix CSV encoding for special characters
