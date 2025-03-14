@@ -326,3 +326,4 @@ Implement CSV export functionality
 Fix CSV encoding for special characters
 Add PDF report generation
 Create date range picker
+Fix date picker timezone handling
