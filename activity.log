@@ -332,3 +332,4 @@ Add custom dashboard layouts
 Fix widget drag-and-drop on touch
 Create user management page
 Add team permissions system
+Fix permission inheritance logic
