@@ -334,3 +334,4 @@ Create user management page
 Add team permissions system
 Fix permission inheritance logic
 Implement audit log viewer
+Add search across all data
