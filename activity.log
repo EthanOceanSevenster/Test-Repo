@@ -337,3 +337,4 @@ Implement audit log viewer
 Add search across all data
 Fix search indexing performance
 Create notification center
+Add email alert configuration
