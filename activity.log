@@ -339,3 +339,4 @@ Fix search indexing performance
 Create notification center
 Add email alert configuration
 Fix alert threshold validation
+Implement data comparison view
