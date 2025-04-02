@@ -340,3 +340,4 @@ Create notification center
 Add email alert configuration
 Fix alert threshold validation
 Implement data comparison view
+Add period-over-period analysis
