@@ -346,3 +346,4 @@ Create onboarding tutorial overlay
 Add keyboard shortcuts
 Fix shortcut conflicts with browser
 Implement auto-save for dashboard config
+Add undo/redo for layout changes
