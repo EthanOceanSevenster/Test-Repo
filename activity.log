@@ -348,3 +348,4 @@ Fix shortcut conflicts with browser
 Implement auto-save for dashboard config
 Add undo/redo for layout changes
 Fix undo stack memory usage
+Create API rate limit dashboard
