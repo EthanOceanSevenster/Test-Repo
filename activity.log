@@ -352,3 +352,4 @@ Create API rate limit dashboard
 Add system health monitoring
 Fix health check false positives
 Remove legacy chart library
+Update to Vue 3.4 composition API
