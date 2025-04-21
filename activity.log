@@ -354,3 +354,4 @@ Fix health check false positives
 Remove legacy chart library
 Update to Vue 3.4 composition API
 Initialize CLI project with Commander.js
+Add argument parsing for commands
