@@ -358,3 +358,4 @@ Add argument parsing for commands
 Create init command for project scaffolding
 Implement template selection prompt
 Add file generation from templates
+Fix template variable interpolation
