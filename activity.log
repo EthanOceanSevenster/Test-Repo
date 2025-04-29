@@ -360,3 +360,4 @@ Implement template selection prompt
 Add file generation from templates
 Fix template variable interpolation
 Create config file management
+Add global and local config support
