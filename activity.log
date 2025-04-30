@@ -361,3 +361,4 @@ Add file generation from templates
 Fix template variable interpolation
 Create config file management
 Add global and local config support
+Fix config file precedence order
