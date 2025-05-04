@@ -364,3 +364,4 @@ Add global and local config support
 Fix config file precedence order
 Implement build command
 Add watch mode for development
+Fix file watcher debouncing
