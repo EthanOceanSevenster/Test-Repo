@@ -367,3 +367,4 @@ Add watch mode for development
 Fix file watcher debouncing
 Create deploy command
 Add SSH deployment support
+Fix SSH key authentication
