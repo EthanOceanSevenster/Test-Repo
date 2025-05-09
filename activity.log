@@ -368,3 +368,4 @@ Fix file watcher debouncing
 Create deploy command
 Add SSH deployment support
 Fix SSH key authentication
+Implement plugin system
