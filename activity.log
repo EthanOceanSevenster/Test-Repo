@@ -370,3 +370,4 @@ Add SSH deployment support
 Fix SSH key authentication
 Implement plugin system
 Add plugin discovery and loading
+Fix plugin dependency resolution
