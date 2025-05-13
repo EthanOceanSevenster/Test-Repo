@@ -371,3 +371,4 @@ Fix SSH key authentication
 Implement plugin system
 Add plugin discovery and loading
 Fix plugin dependency resolution
+Create interactive setup wizard
