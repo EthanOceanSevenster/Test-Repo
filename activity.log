@@ -373,3 +373,4 @@ Add plugin discovery and loading
 Fix plugin dependency resolution
 Create interactive setup wizard
 Add progress bar for long operations
+Fix progress bar rendering in CI
