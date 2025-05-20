@@ -376,3 +376,4 @@ Add progress bar for long operations
 Fix progress bar rendering in CI
 Implement verbose logging flag
 Add colored output with chalk
+Fix color output in non-TTY environments
