@@ -377,3 +377,4 @@ Fix progress bar rendering in CI
 Implement verbose logging flag
 Add colored output with chalk
 Fix color output in non-TTY environments
+Create man page documentation
