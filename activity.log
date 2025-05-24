@@ -379,3 +379,4 @@ Add colored output with chalk
 Fix color output in non-TTY environments
 Create man page documentation
 Add auto-completion for bash and zsh
+Fix completion for nested commands
