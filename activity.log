@@ -381,3 +381,4 @@ Create man page documentation
 Add auto-completion for bash and zsh
 Fix completion for nested commands
 Implement version check and update
+Add changelog generation
