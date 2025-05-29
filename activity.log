@@ -383,3 +383,4 @@ Fix completion for nested commands
 Implement version check and update
 Add changelog generation
 Fix changelog date formatting
+Create npm publish workflow
