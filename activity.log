@@ -385,3 +385,4 @@ Add changelog generation
 Fix changelog date formatting
 Create npm publish workflow
 Add pre-publish validation
+Fix package.json bin path
