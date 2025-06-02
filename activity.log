@@ -386,3 +386,4 @@ Fix changelog date formatting
 Create npm publish workflow
 Add pre-publish validation
 Fix package.json bin path
+Implement telemetry opt-in
