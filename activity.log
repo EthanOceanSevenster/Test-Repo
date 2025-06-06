@@ -389,3 +389,4 @@ Fix package.json bin path
 Implement telemetry opt-in
 Add error reporting to Sentry
 Fix stack trace source mapping
+Create Docker image for CLI
