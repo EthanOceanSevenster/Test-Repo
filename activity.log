@@ -391,3 +391,4 @@ Add error reporting to Sentry
 Fix stack trace source mapping
 Create Docker image for CLI
 Add Homebrew formula
+Fix binary linking on macOS
