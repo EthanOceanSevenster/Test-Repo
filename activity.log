@@ -394,3 +394,4 @@ Add Homebrew formula
 Fix binary linking on macOS
 Remove deprecated command aliases
 Update Node.js minimum version
+Write comprehensive test suite
