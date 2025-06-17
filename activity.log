@@ -397,3 +397,4 @@ Update Node.js minimum version
 Write comprehensive test suite
 Fix snapshot tests after refactor
 Add integration tests for deploy
+Clean up temp files after tests
