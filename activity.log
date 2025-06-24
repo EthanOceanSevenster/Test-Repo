@@ -402,3 +402,4 @@ Initialize GraphQL API with Apollo Server
 Create type definitions for User
 Add resolvers for user queries
 Implement user mutation resolvers
+Create Post type and relations
