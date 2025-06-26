@@ -404,3 +404,4 @@ Add resolvers for user queries
 Implement user mutation resolvers
 Create Post type and relations
 Add nested resolver for post author
+Fix N+1 query with DataLoader
