@@ -407,3 +407,4 @@ Add nested resolver for post author
 Fix N+1 query with DataLoader
 Implement cursor-based pagination
 Add connection type for posts
+Fix cursor encoding for UUID
