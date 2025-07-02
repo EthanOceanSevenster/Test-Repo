@@ -408,3 +408,4 @@ Fix N+1 query with DataLoader
 Implement cursor-based pagination
 Add connection type for posts
 Fix cursor encoding for UUID
+Create subscription for new posts
