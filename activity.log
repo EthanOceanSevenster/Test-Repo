@@ -409,3 +409,4 @@ Implement cursor-based pagination
 Add connection type for posts
 Fix cursor encoding for UUID
 Create subscription for new posts
+Add WebSocket transport config
