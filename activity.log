@@ -411,3 +411,4 @@ Fix cursor encoding for UUID
 Create subscription for new posts
 Add WebSocket transport config
 Fix subscription memory leak
+Implement input validation directives
