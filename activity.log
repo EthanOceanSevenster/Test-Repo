@@ -413,3 +413,4 @@ Add WebSocket transport config
 Fix subscription memory leak
 Implement input validation directives
 Add custom scalar types
+Fix DateTime scalar parsing
