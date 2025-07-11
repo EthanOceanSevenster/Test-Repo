@@ -415,3 +415,4 @@ Implement input validation directives
 Add custom scalar types
 Fix DateTime scalar parsing
 Create authentication middleware
+Add field-level authorization
