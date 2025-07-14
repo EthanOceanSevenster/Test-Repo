@@ -417,3 +417,4 @@ Fix DateTime scalar parsing
 Create authentication middleware
 Add field-level authorization
 Fix auth context propagation
+Implement query complexity analysis
