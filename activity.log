@@ -420,3 +420,4 @@ Fix auth context propagation
 Implement query complexity analysis
 Add depth limiting for queries
 Fix complexity calculation for lists
+Create schema stitching config
