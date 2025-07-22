@@ -423,3 +423,4 @@ Fix complexity calculation for lists
 Create schema stitching config
 Add remote schema integration
 Fix schema merge conflicts
+Implement persisted queries
