@@ -424,3 +424,4 @@ Create schema stitching config
 Add remote schema integration
 Fix schema merge conflicts
 Implement persisted queries
+Add automatic query whitelisting
