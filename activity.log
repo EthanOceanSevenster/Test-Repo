@@ -426,3 +426,4 @@ Fix schema merge conflicts
 Implement persisted queries
 Add automatic query whitelisting
 Fix persisted query cache
+Create GraphQL playground config
