@@ -429,3 +429,4 @@ Fix persisted query cache
 Create GraphQL playground config
 Add request batching support
 Fix batched mutation ordering
+Implement file upload via GraphQL
