@@ -431,3 +431,4 @@ Add request batching support
 Fix batched mutation ordering
 Implement file upload via GraphQL
 Add multipart request handling
+Fix upload stream processing
