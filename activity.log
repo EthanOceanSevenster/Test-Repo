@@ -433,3 +433,4 @@ Implement file upload via GraphQL
 Add multipart request handling
 Fix upload stream processing
 Create federation gateway
+Add subgraph service config
