@@ -435,3 +435,4 @@ Fix upload stream processing
 Create federation gateway
 Add subgraph service config
 Fix federation entity resolution
+Implement schema registry
