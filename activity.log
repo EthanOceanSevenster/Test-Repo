@@ -436,3 +436,4 @@ Create federation gateway
 Add subgraph service config
 Fix federation entity resolution
 Implement schema registry
+Add breaking change detection
