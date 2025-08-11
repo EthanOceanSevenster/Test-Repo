@@ -438,3 +438,4 @@ Fix federation entity resolution
 Implement schema registry
 Add breaking change detection
 Fix schema comparison logic
+Create performance tracing
