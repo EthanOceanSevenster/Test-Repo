@@ -440,3 +440,4 @@ Add breaking change detection
 Fix schema comparison logic
 Create performance tracing
 Add Apollo Studio integration
+Fix trace sampling configuration
