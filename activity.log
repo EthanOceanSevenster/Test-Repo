@@ -442,3 +442,4 @@ Create performance tracing
 Add Apollo Studio integration
 Fix trace sampling configuration
 Remove deprecated schema fields
+Update Apollo Server to v4
