@@ -446,3 +446,4 @@ Update Apollo Server to v4
 Set up monorepo with Turborepo
 Create shared packages directory
 Add shared TypeScript config
+Create API gateway service
