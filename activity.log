@@ -449,3 +449,4 @@ Add shared TypeScript config
 Create API gateway service
 Implement request routing logic
 Add service discovery mechanism
+Fix health check aggregation
