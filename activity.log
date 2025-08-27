@@ -450,3 +450,4 @@ Create API gateway service
 Implement request routing logic
 Add service discovery mechanism
 Fix health check aggregation
+Create user service
