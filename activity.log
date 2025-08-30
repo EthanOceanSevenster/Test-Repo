@@ -452,3 +452,4 @@ Add service discovery mechanism
 Fix health check aggregation
 Create user service
 Add user database migrations
+Fix user service test isolation
