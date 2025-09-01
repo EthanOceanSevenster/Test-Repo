@@ -454,3 +454,4 @@ Create user service
 Add user database migrations
 Fix user service test isolation
 Create notification service
+Add email template engine
