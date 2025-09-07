@@ -458,3 +458,4 @@ Add email template engine
 Fix template rendering errors
 Implement message queue with RabbitMQ
 Add dead letter queue handling
+Fix message acknowledgment timing
