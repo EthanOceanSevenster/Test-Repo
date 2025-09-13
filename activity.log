@@ -463,3 +463,4 @@ Create event sourcing system
 Add event store implementation
 Fix event replay ordering
 Implement saga pattern for orders
+Add compensation logic for failures
