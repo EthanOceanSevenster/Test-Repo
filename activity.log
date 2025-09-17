@@ -466,3 +466,4 @@ Implement saga pattern for orders
 Add compensation logic for failures
 Fix saga timeout handling
 Create shared logging library
+Add distributed tracing with Jaeger
