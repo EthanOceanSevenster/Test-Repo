@@ -467,3 +467,4 @@ Add compensation logic for failures
 Fix saga timeout handling
 Create shared logging library
 Add distributed tracing with Jaeger
+Fix trace context propagation
