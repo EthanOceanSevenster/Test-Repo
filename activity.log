@@ -472,3 +472,4 @@ Implement circuit breaker pattern
 Add fallback responses
 Fix circuit state transitions
 Create Kubernetes manifests
+Add Helm chart for deployment
