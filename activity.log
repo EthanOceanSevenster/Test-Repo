@@ -474,3 +474,4 @@ Fix circuit state transitions
 Create Kubernetes manifests
 Add Helm chart for deployment
 Fix resource limit configuration
+Implement horizontal pod autoscaling
