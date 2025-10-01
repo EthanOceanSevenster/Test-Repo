@@ -476,3 +476,4 @@ Add Helm chart for deployment
 Fix resource limit configuration
 Implement horizontal pod autoscaling
 Add liveness and readiness probes
+Fix probe endpoint timing
