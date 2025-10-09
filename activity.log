@@ -482,3 +482,4 @@ Add contract testing with Pact
 Fix consumer-driven contract tests
 Implement feature flags service
 Add A/B testing framework
+Fix flag evaluation caching
