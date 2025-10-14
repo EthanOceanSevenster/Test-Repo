@@ -486,3 +486,4 @@ Fix flag evaluation caching
 Create service mesh configuration
 Add mutual TLS between services
 Fix certificate rotation
+Remove legacy monolith code
