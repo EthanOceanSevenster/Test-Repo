@@ -493,3 +493,4 @@ Configure Prisma ORM with PostgreSQL
 Create database schema for tenants
 Add multi-tenancy middleware
 Implement tenant isolation
+Fix tenant context in async operations
