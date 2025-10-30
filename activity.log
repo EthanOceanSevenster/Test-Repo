@@ -498,3 +498,4 @@ Create landing page with pricing
 Add Stripe subscription integration
 Fix webhook event processing
 Implement usage-based billing
+Add billing dashboard
