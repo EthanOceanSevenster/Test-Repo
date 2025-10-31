@@ -499,3 +499,4 @@ Add Stripe subscription integration
 Fix webhook event processing
 Implement usage-based billing
 Add billing dashboard
+Fix invoice generation formatting
