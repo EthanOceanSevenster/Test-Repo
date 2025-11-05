@@ -502,3 +502,4 @@ Add billing dashboard
 Fix invoice generation formatting
 Create team invitation system
 Add role management UI
+Fix invitation email templates
