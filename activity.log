@@ -505,3 +505,4 @@ Add role management UI
 Fix invitation email templates
 Implement SSO with SAML
 Add identity provider configuration
+Fix SAML assertion parsing
