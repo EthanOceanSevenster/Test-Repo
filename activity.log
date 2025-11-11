@@ -507,3 +507,4 @@ Implement SSO with SAML
 Add identity provider configuration
 Fix SAML assertion parsing
 Create audit logging system
+Add compliance report generation
