@@ -512,3 +512,4 @@ Fix audit log search performance
 Implement data export (GDPR)
 Add account deletion workflow
 Fix cascading deletion order
+Create API key management
