@@ -513,3 +513,4 @@ Implement data export (GDPR)
 Add account deletion workflow
 Fix cascading deletion order
 Create API key management
+Add rate limiting per API key
