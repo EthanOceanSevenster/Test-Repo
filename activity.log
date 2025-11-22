@@ -515,3 +515,4 @@ Fix cascading deletion order
 Create API key management
 Add rate limiting per API key
 Fix rate limit header formatting
+Implement custom domain support
