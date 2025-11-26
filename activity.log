@@ -518,3 +518,4 @@ Fix rate limit header formatting
 Implement custom domain support
 Add SSL certificate provisioning
 Fix DNS verification process
+Create status page service
