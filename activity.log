@@ -523,3 +523,4 @@ Add incident management
 Fix status update notifications
 Implement backup and restore
 Add point-in-time recovery
+Fix backup encryption
