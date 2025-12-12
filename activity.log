@@ -530,3 +530,4 @@ Fix tour step positioning
 Implement changelog in-app widget
 Add feature request voting
 Fix vote deduplication
+Remove beta feature flags
