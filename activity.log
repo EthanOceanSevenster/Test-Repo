@@ -540,3 +540,4 @@ Implement data extraction pipeline
 Add CSV output formatting
 Fix encoding issues with Unicode
 Create email automation script
+Add IMAP inbox monitoring
