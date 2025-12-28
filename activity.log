@@ -542,3 +542,4 @@ Fix encoding issues with Unicode
 Create email automation script
 Add IMAP inbox monitoring
 Fix attachment download handling
+Implement PDF text extraction
