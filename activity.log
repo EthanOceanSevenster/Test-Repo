@@ -544,3 +544,4 @@ Add IMAP inbox monitoring
 Fix attachment download handling
 Implement PDF text extraction
 Add OCR processing with Tesseract
+Fix image preprocessing for OCR
