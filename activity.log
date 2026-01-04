@@ -547,3 +547,4 @@ Add OCR processing with Tesseract
 Fix image preprocessing for OCR
 Create data cleaning utilities
 Add duplicate detection algorithm
+Fix fuzzy matching threshold
