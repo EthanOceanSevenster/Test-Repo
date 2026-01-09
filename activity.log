@@ -551,3 +551,4 @@ Fix fuzzy matching threshold
 Implement scheduled task runner
 Add cron expression parser
 Fix timezone handling in scheduler
+Create database migration tool
