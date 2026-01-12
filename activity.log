@@ -553,3 +553,4 @@ Add cron expression parser
 Fix timezone handling in scheduler
 Create database migration tool
 Add rollback functionality
+Fix migration ordering algorithm
