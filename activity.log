@@ -562,3 +562,4 @@ Add request replay from logs
 Fix response assertion matching
 Implement file sync utility
 Add conflict resolution strategy
+Fix symbolic link handling
