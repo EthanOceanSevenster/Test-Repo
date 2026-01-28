@@ -565,3 +565,4 @@ Add conflict resolution strategy
 Fix symbolic link handling
 Create report generation tool
 Add chart generation with matplotlib
+Fix chart export resolution
