@@ -569,3 +569,4 @@ Fix chart export resolution
 Implement Slack bot integration
 Add command handler system
 Fix message threading support
+Create deployment automation
