@@ -571,3 +571,4 @@ Add command handler system
 Fix message threading support
 Create deployment automation
 Add rollback on health check failure
+Fix SSH connection pooling
