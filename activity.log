@@ -575,3 +575,4 @@ Fix SSH connection pooling
 Remove legacy Python 2 compatibility
 Update requirements.txt versions
 Add type hints throughout codebase
+Fix mypy type errors
