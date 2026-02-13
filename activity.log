@@ -577,3 +577,4 @@ Update requirements.txt versions
 Add type hints throughout codebase
 Fix mypy type errors
 Write pytest test suite
+Clean up temporary file handling
