@@ -584,3 +584,4 @@ Add input field components
 Implement form field wrappers
 Create select dropdown component
 Fix dropdown z-index layering
+Add modal dialog component
