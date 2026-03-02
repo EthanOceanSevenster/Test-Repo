@@ -590,3 +590,4 @@ Fix toast stacking animation
 Create tooltip component
 Add popover with arrow positioning
 Fix popover boundary detection
+Create data table component
