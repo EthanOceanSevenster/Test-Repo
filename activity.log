@@ -595,3 +595,4 @@ Add virtual scrolling for tables
 Fix table column resize handles
 Implement accordion component
 Add tabs component with animations
+Fix tab keyboard navigation
