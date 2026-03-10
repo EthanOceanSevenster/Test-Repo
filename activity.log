@@ -596,3 +596,4 @@ Fix table column resize handles
 Implement accordion component
 Add tabs component with animations
 Fix tab keyboard navigation
+Create breadcrumb component
