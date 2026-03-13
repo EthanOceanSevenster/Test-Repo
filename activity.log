@@ -598,3 +598,4 @@ Add tabs component with animations
 Fix tab keyboard navigation
 Create breadcrumb component
 Add pagination component
+Fix pagination edge cases
