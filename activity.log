@@ -599,3 +599,4 @@ Fix tab keyboard navigation
 Create breadcrumb component
 Add pagination component
 Fix pagination edge cases
+Implement avatar component
