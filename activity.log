@@ -601,3 +601,4 @@ Add pagination component
 Fix pagination edge cases
 Implement avatar component
 Add badge notification dot
+Fix badge positioning on avatar
