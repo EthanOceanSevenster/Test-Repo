@@ -604,3 +604,4 @@ Add badge notification dot
 Fix badge positioning on avatar
 Create card component library
 Add skeleton loading variants
+Fix skeleton animation performance
