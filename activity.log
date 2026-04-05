@@ -615,3 +615,4 @@ Implement spacing scale tokens
 Add component composition examples
 Fix prop type documentation
 Create icon library component
+Add SVG sprite generation
