@@ -617,3 +617,4 @@ Fix prop type documentation
 Create icon library component
 Add SVG sprite generation
 Fix icon alignment in buttons
+Implement theme provider
