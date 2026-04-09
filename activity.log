@@ -618,3 +618,4 @@ Create icon library component
 Add SVG sprite generation
 Fix icon alignment in buttons
 Implement theme provider
+Add CSS custom properties export
