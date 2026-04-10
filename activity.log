@@ -619,3 +619,4 @@ Add SVG sprite generation
 Fix icon alignment in buttons
 Implement theme provider
 Add CSS custom properties export
+Fix theme switching flash
