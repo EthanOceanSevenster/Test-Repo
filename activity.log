@@ -621,3 +621,4 @@ Implement theme provider
 Add CSS custom properties export
 Fix theme switching flash
 Create Figma token sync
+Add visual regression tests
