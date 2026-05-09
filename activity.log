@@ -641,3 +641,4 @@ Add custom metrics collection
 Fix metrics aggregation window
 Implement graceful shutdown
 Add connection draining
+Fix timeout configuration
