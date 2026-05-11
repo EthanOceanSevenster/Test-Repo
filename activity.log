@@ -642,3 +642,4 @@ Fix metrics aggregation window
 Implement graceful shutdown
 Add connection draining
 Fix timeout configuration
+Create deployment pipeline
