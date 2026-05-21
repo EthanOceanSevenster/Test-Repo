@@ -650,3 +650,4 @@ Add gradual rollout support
 Fix rollout percentage calculation
 Create API rate limiting
 Add client SDK generation
+Fix SDK type definitions
