@@ -652,3 +652,4 @@ Create API rate limiting
 Add client SDK generation
 Fix SDK type definitions
 Implement webhook delivery
+Add retry with exponential backoff
