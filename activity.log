@@ -653,3 +653,4 @@ Add client SDK generation
 Fix SDK type definitions
 Implement webhook delivery
 Add retry with exponential backoff
+Fix webhook signature verification
