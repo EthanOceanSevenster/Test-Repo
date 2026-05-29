@@ -656,3 +656,4 @@ Add retry with exponential backoff
 Fix webhook signature verification
 Create admin management panel
 Add bulk operations support
+Fix bulk delete confirmation
