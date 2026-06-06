@@ -662,3 +662,4 @@ Add full-text search API
 Fix search relevance scoring
 Create data migration scripts
 Add backward compatibility checks
+Fix migration rollback procedure
