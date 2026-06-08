@@ -663,3 +663,4 @@ Fix search relevance scoring
 Create data migration scripts
 Add backward compatibility checks
 Fix migration rollback procedure
+Remove deprecated API versions
